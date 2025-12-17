@@ -1,0 +1,1 @@
+# Peta_Tingkat_Kemiskinan_Kabupaten_Pekalongan_Tahun_2022
